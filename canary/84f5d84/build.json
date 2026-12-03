@@ -1,0 +1,168 @@
+{
+  "id": "cctypewriter",
+  "family": "CCTypewriter",
+  "scripts": [
+    "Sinh"
+  ],
+  "version": "1.000",
+  "channel": "canary",
+  "commit": "84f5d84b302482d105c32f95d199e1c141c891d6",
+  "commit_short": "84f5d84",
+  "ref_name": "dev",
+  "repository": "mooniak/cctypewriter-font",
+  "run_url": "https://github.com/mooniak/cctypewriter-font/actions/runs/47044320110",
+  "actor": "pathumego",
+  "generated_at": "2026-12-03T05:41:50Z",
+  "qa": {
+    "profile": "mooniak",
+    "verdict": "fail",
+    "pass_rate": 76,
+    "counts": {
+      "FAIL": 1,
+      "WARN": 13,
+      "SKIP": 50,
+      "INFO": 12,
+      "PASS": 81
+    },
+    "total_checks": 157
+  },
+  "stage": {
+    "n": 1,
+    "name": "Bootstrap",
+    "cumulative": 9,
+    "total": 110,
+    "gate_met": true,
+    "kernel_checkable_complete": false,
+    "kernel_complete": null,
+    "unverified_kernel_entries": [
+      "classic-conjuncts",
+      "conjunct-i-forms",
+      "ksha",
+      "rakaransaya",
+      "repaya",
+      "yansaya"
+    ]
+  },
+  "files": [
+    {
+      "path": "fonts/otf/CCTypewriterCANARY-Regular.otf",
+      "format": "otf",
+      "bytes": 56752,
+      "sha256": "1ee8b894707b4794f1fdddae3589cc5c0ae2c089a916affb9416255285415677",
+      "style": "Regular",
+      "kind": "static"
+    },
+    {
+      "path": "fonts/ttf/CCTypewriterCANARY-Regular.ttf",
+      "format": "ttf",
+      "bytes": 94280,
+      "sha256": "47f5ca22cb5443f941cf3655b358373665715b86f53ce29097ac1006a74767c6",
+      "style": "Regular",
+      "kind": "static"
+    },
+    {
+      "path": "fonts/webfonts/CCTypewriterCANARY-Regular.woff2",
+      "format": "woff2",
+      "bytes": 39700,
+      "sha256": "e92dcdecbd99d4a23f878a893b26b4c7d9739b3f3fc8dbdc4986310f6d361da9",
+      "style": "Regular",
+      "kind": "static"
+    }
+  ],
+  "proof_gate": {
+    "stage": 1,
+    "gated": true,
+    "shown": [
+      "shape-groups",
+      "sinhala-alphabet",
+      "spacing_strings",
+      "test-texts-stages"
+    ],
+    "withheld": [
+      [
+        "classical-texts",
+        9
+      ],
+      [
+        "conjuncts",
+        9
+      ],
+      [
+        "devanagari-pangram",
+        9
+      ],
+      [
+        "display-strings",
+        4
+      ],
+      [
+        "indo-arabic-numerals",
+        4
+      ],
+      [
+        "kern-pairs",
+        3
+      ],
+      [
+        "libreoffice-ui-strings",
+        4
+      ],
+      [
+        "marks",
+        5
+      ],
+      [
+        "mixed-script",
+        9
+      ],
+      [
+        "multiscript",
+        9
+      ],
+      [
+        "numerals",
+        4
+      ],
+      [
+        "ot-features",
+        9
+      ],
+      [
+        "pali-and-sanskrit-words",
+        9
+      ],
+      [
+        "prose",
+        4
+      ],
+      [
+        "punctuation",
+        4
+      ],
+      [
+        "rakar",
+        9
+      ],
+      [
+        "signs-combinations",
+        5
+      ],
+      [
+        "sinhala-pangram",
+        3
+      ],
+      [
+        "structured-texts",
+        4
+      ],
+      [
+        "tamil-pangram",
+        9
+      ]
+    ],
+    "missing_for_next": [
+      "fam-i-term"
+    ],
+    "scripts": []
+  }
+}
